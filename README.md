@@ -1,6 +1,8 @@
 # TO-DO CLI
 This is an app that allows you to keep track of your TO-DOs through simple commands.
 
+Hey will, I'm making some changes to your readME!
+
 You only need Python3 to run the code.
 
 ```bash python app.py usage: app.py [-h] [--add TASK] [--view] [--delete INDEX]
